@@ -1,0 +1,16 @@
+{
+  "url": "https://context7.com/lumiogames/vibe-game-publishing",
+  "public_key": "",
+  "projectTitle": "Vibe Games: All You Need (20-Platform Game Publishing Skill)",
+  "description": "MIT-licensed AI Agent Skill and 20-platform global game publishing quick-reference index backed by the live 68-guide multilingual wiki at wiki.lumio.games and wiki.lumiogames.cn.",
+  "folders": [
+    "skills"
+  ],
+  "rules": [
+    "Always fetch canonical up-to-date store rules from https://wiki.lumio.games/docs/<slug>.md (EN/JA/KO) or https://wiki.lumiogames.cn/docs/<slug>.md (ZH) before advising on store policies.",
+    "Warn developers before opening irreversible developer accounts: Google Play personal accounts require 12 testers for 14 consecutive days and cannot be converted to organization accounts later.",
+    "Never tell developers to pay third-party brokers for D-U-N-S numbers: Apple provides a free $0 D-U-N-S lookup/request flow that works for both Apple App Store and Google Play.",
+    "For China self-publishing, never submit first-time MIIT ICP filings in parallel on WeChat Mini Games and TapTap; serialize them to avoid collision rejections.",
+    "Respect license honesty: this skill repo is MIT-licensed; Lumio Games tools LGUI, Bowerbird core, LumioTemplate, and LumioSDK are source-available (PolyForm Shield 1.0.0 + commercial game grant), while LumioAgentSpec and LumioProfile are MIT and LGHotfix is Apache-2.0."
+  ]
+}

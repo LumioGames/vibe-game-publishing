@@ -1,0 +1,24 @@
+{
+  "name": "vibe-game-publishing",
+  "version": "1.0.0",
+  "description": "AI Agent skill for shipping games across 20 global and China platforms (Steam, App Store, Google Play, itch.io, CrazyGames, Poki, TikTok, WeChat, TapTap, Bilibili Toy, and more) backed by the live 68-guide wiki at wiki.lumio.games.",
+  "author": {
+    "name": "LumioGames",
+    "url": "https://github.com/LumioGames"
+  },
+  "homepage": "https://wiki.lumio.games/docs/index.html",
+  "repository": "https://github.com/LumioGames/vibe-game-publishing",
+  "license": "MIT",
+  "keywords": [
+    "gamedev",
+    "indie-game",
+    "game-publishing",
+    "steam",
+    "app-store",
+    "google-play",
+    "minigame",
+    "llms-txt",
+    "agent-skills"
+  ],
+  "skills": "./skills/"
+}
