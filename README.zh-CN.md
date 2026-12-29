@@ -61,6 +61,7 @@ codex plugin add vibe-game-publishing@vibe-game-publishing
 ## Lumio Games 开发者生态
 
 - **官网与免费 H5 游戏托管**：[Lumio Games（lumiogames.cn）](https://lumiogames.cn/) · [创作中心](https://lumiogames.cn/studio/)
+- **免费浏览器开发工具**：[20 平台游戏上架决策计算器](https://lumiogames.cn/tools/publish-calculator.html) · [H5 / WebGPU 包体体检器](https://lumiogames.cn/tools/h5-bundle-check.html) · [全部免费工具](https://lumiogames.cn/tools/)
 - **公开工具链**：
   - [LGUI](https://github.com/LumioGames/LGUI) · [Bowerbird](https://github.com/LumioGames/Bowerbird) · [LumioTemplate](https://github.com/LumioGames/LumioTemplate) · [LumioSDK](https://github.com/LumioGames/LumioSDK)（源码公开，PolyForm Shield 1.0.0 + 附加许可，个人和公司做商业游戏均可免费使用）
   - [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) · [LumioProfile](https://github.com/LumioGames/LumioProfile)（**MIT 开源**）
